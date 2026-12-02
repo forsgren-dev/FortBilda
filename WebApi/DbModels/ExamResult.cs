@@ -11,6 +11,6 @@ namespace WebApi.DbModels
 
         // Nav Props
         public ExamAssignment? ExamAssignment { get; set; }
-        public ExamAnswer? ExamAnswer { get; set; }
+        public List<ExamAnswer> SelectedExamAnswers { get; set; } = [];
     }
 }

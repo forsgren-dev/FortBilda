@@ -4,7 +4,7 @@ namespace WebApi.DbModels
     {
         public int Id { get; set; }
         public int ExamId { get; set; }
-        public string? QuestionText { get; set; } = default;
+        public string QuestionText { get; set; } = string.Empty;
         public string? ImagePath { get; set; } = default;
         public int SortOrder { get; set; } = default;
 
