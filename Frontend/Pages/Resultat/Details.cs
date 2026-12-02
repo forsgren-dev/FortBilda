@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
-namespace FortBilda.Frontend.Pages.MyExams;
+namespace FortBilda.Frontend.Pages.Resultat;
 
-public class MyExamsIndexModel : PageModel
+public class ResultatDetailsModel : PageModel
 {
     public void OnGet()
     {
