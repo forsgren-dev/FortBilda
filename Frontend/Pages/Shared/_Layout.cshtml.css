@@ -7,6 +7,15 @@ a.navbar-brand {
   word-break: break-all;
 }
 
+
+.main-content {
+  flex: 1;
+  background-image: url('images/bg/fortbilda_bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
 a {
   color: #0077cc;
 }
@@ -40,8 +49,6 @@ button.accept-policy {
 }
 
 .footer {
-  position: absolute;
-  bottom: 0;
   width: 100%;
   white-space: nowrap;
   line-height: 60px;
