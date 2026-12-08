@@ -32,6 +32,9 @@
                             <li class="nav-item">
                                 <a class="nav-link text-dark" asp-area="" asp-page="/Resultat/Index">Resultat</a>
                             </li>
+                            <li class="nav-item-align-right ms-auto">
+                                <a class="nav-link text-dark" href="#loginModal" data-bs-toggle="modal" role="button">Login</a>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -50,7 +53,7 @@
                 &copy; 2026 - FortBilda
             </div>
         </footer>
-
+        <partial name="~/Pages/Shared/LoginModal.cshtml" />
         <script src="~/lib/jquery/dist/jquery.min.js"></script>
         <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
         <script src="~/js/site.js" asp-append-version="true"></script>
