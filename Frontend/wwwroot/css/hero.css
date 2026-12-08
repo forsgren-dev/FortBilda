@@ -1,0 +1,147 @@
+.home-hero {
+  background-image:
+    linear-gradient(90deg, rgba(0, 61, 43, 0.82), rgba(0, 61, 43, 0.35) 48%, transparent 76%),
+    url("../images/bg/fortbilda_bg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  align-items: center;
+  min-height: 60dvh;
+}
+
+.hero-grid {
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 3rem;
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+}
+
+.hero-grid > .hero-text {
+  color: #fff;
+}
+
+.hero-toptext {
+  margin-bottom: 1.25rem;
+  color: #d7fb73;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-toptext::before {
+  content: "";
+  display: inline-block;
+  width: 2.5rem;
+  height: 2px;
+  margin-right: 0.75rem;
+  vertical-align: middle;
+  background-color: currentColor;
+}
+
+.hero-text h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(2.25rem, 3.2vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.08;
+}
+
+.hero-text h1 span {
+  display: block;
+  color: #b6f534;
+}
+
+.hero-lead {
+  max-width: 34rem;
+  margin-bottom: 0;
+  font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+  line-height: 1.5;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.75rem;
+}
+
+.hero-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-primary {
+  color: #092541;
+  background: linear-gradient(180deg, #ddff4a, #89dc21);
+}
+
+.hero-primary:hover {
+  color: #092541;
+  background: #d7fa49;
+}
+
+.hero-secondary {
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  color: #fff;
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.hero-secondary:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.hero-actions a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.hero-benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 0;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  color: #fff;
+  font-size: 0.875rem;
+  list-style: none;
+}
+
+.hero-benefits li + li {
+  margin-left: 1rem;
+  padding-left: 1rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.hero-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  transform: scale(1);
+  transform-origin: center;
+  filter: drop-shadow(18px 30px 8px rgba(0, 0, 0, 0.5));
+}
+
+@media (max-width: 767px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-benefits li + li {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .hero-benefits {
+    gap: 0.75rem 1.25rem;
+  }
+}

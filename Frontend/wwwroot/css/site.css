@@ -36,40 +36,6 @@ html {
   }
 }
 
-.home-hero {
-  background-image: url("../images/bg/fortbilda_bg.jpg");
-  background-size: cover;
-  background-position: center;
-  display: grid;
-  align-items: center;
-  min-height: 60dvh;
-}
-
-.hero-grid {
-  width: min(100% - 2rem, 1200px);
-  margin-inline: auto;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: 3rem;
-}
-
-.hero-image img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  transform: scale(1.2);
-  transform-origin: center;
-  filter: drop-shadow(18px 30px 8px rgba(0, 0, 0, 0.5));
-}
-
-@media (max-width: 767px) {
-  .hero-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-
 body {
   min-height: 100vh;
   display: flex;
