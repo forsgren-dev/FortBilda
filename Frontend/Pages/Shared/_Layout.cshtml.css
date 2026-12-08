@@ -13,6 +13,11 @@ a.navbar-brand {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  background: url("../images/bg/fortbilda_bg.jpg") center / cover no-repeat;
+}
+
+.main-content:has(.home-hero) {
+  background: none;
 }
 
 a {
