@@ -10,7 +10,6 @@ a.navbar-brand {
 
 .main-content {
   flex: 1;
-  background-image: url('images/bg/fortbilda_bg.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

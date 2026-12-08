@@ -26,7 +26,7 @@ html {
 }
 
 @media (min-width: 576px) {
-  .navbar > .container {
+  .navbar>.container {
     align-items: flex-end;
   }
 
@@ -35,6 +35,31 @@ html {
     padding-bottom: 0;
   }
 }
+
+.home-hero {
+  background-image: url("../images/bg/fortbilda_bg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: grid;
+  align-items: center;
+  min-height: 50dvh;
+}
+
+.hero-grid {
+  width: min(100% - 2rem, 1200px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 3rem;
+}
+
+@media (max-width: 767px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 body {
   min-height: 100vh;
