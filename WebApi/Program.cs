@@ -1,12 +1,19 @@
 using Microsoft.EntityFrameworkCore;
+using WebApi.DbContext;
 
 var builder = WebApplication.CreateBuilder(args);
+var secretsPath = Path.GetFullPath("../../../FortBilda.secrets.json",
+    builder.Environment.ContentRootPath);
 
-string? connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+builder.Configuration.AddJsonFile(secretsPath, optional: false);
+
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? throw new InvalidOperationException("DefaultConnection was not found.");
 
 // Add services to the container.
 
 builder.Services.AddControllers();
+
 builder.Services.AddDbContext<WebApi.DbContext.MainDbContext>(options =>
     options.UseSqlServer(connectionString));
 
