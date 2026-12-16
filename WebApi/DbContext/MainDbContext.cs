@@ -22,6 +22,12 @@ namespace WebApi.DbContext
                 .HasIndex(x => new { x.UserId, x.ExamId })
                 .IsUnique();
 
+            modelBuilder.Entity<ExamAssignment>()
+                .HasOne(a => a.Exam)
+                .WithMany(e => e.Assignments)
+                .HasForeignKey(a => a.ExamId)
+                .OnDelete(DeleteBehavior.ClientCascade);
+
             modelBuilder.Entity<ExamResult>()
                 .HasIndex(x => x.ExamAssignmentId)
                 .IsUnique();
